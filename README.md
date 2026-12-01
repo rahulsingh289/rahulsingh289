@@ -65,7 +65,3 @@ Neurix is a modern full-stack AI conversational assistant built to deliver a smo
 <p align="center">
   Building solutions for an AI-driven world.
 </p>
-
-<p align="center">
-  Learning fast. Building better. Thinking ahead.
-</p>
